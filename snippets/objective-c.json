@@ -1,0 +1,32 @@
+{
+  "UIKit View Controller": {
+    "prefix": "uivc",
+    "body": [
+      "@interface ${1:Name}ViewController : UIViewController",
+      "@end",
+      "",
+      "@implementation ${1:Name}ViewController",
+      "",
+      "- (void)viewDidLoad {",
+      "    [super viewDidLoad];",
+      "    self.view.backgroundColor = [UIColor ${2:whiteColor}];",
+      "    $0",
+      "}",
+      "",
+      "@end"
+    ],
+    "description": "Programmatic UIKit view controller compatible with iOS 6."
+  },
+  "App Delegate Launch": {
+    "prefix": "ioslaunch",
+    "body": [
+      "- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {",
+      "    self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];",
+      "    self.window.rootViewController = [[${1:ViewController} alloc] init];",
+      "    [self.window makeKeyAndVisible];",
+      "    return YES;",
+      "}"
+    ],
+    "description": "Minimal iOS 6 app delegate launch method."
+  }
+}
